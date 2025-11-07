@@ -1,0 +1,22 @@
+# Python / virtualenv
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+novelty_att/
+
+# Data caches & outputs
+data_cache/
+outputs/
+/mnt/
+*.pt
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
